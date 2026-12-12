@@ -1,0 +1,27 @@
+# Calepin Fiscal
+
+> Outils gratuits et guides en français sur la TPS et la TVQ pour les travailleurs autonomes du Québec : calculateurs, dates limites, seuil de 30 000 $ du petit fournisseur, méthode rapide, modèles Excel gratuits, et une trousse Excel payante pour suivre la taxe nette chaque trimestre. Information générale, pas un avis fiscal ; ne remplace pas un comptable. Les taux et règles se vérifient sur revenuquebec.ca et canada.ca.
+
+## Outils gratuits
+
+- [Calculateur TPS/TVQ, y compris inversé](https://calepin-fiscal.github.io/index.html) : ajoute ou retire la TPS (5 %) et la TVQ (9,975 %) d'un montant.
+- [Dates limites TPS/TVQ 2026-2027](https://calepin-fiscal.github.io/dates-limites-declaration-tps-tvq.html) : date exacte de déclaration et de versement selon la période (mensuelle, trimestrielle, annuelle), avec les reports officiels.
+- [Seuil de 30 000 $ du petit fournisseur](https://calepin-fiscal.github.io/seuil-petit-fournisseur.html) : vérifie le seuil trimestre par trimestre.
+- [Méthode rapide TPS/TVQ](https://calepin-fiscal.github.io/methode-rapide-tps-tvq.html) : compare méthode rapide et méthode régulière.
+
+## Guides
+
+- [Préparer sa déclaration TPS/TVQ](https://calepin-fiscal.github.io/preparer-declaration-tps-tvq.html) : ventes, taxes perçues, CTI, RTI et taxe nette.
+- [Inscription volontaire à la TPS/TVQ](https://calepin-fiscal.github.io/inscription-volontaire-tps-tvq.html) : obligatoire ou volontaire sous 30 000 $.
+- [Mentions obligatoires d'une facture de travailleur autonome](https://calepin-fiscal.github.io/facture-travailleur-autonome-mentions.html), avec modèle Excel gratuit.
+- [Fichier Excel de comptabilité pour travailleur autonome](https://calepin-fiscal.github.io/tableur-excel-travailleur-autonome.html) : comparaison des options.
+
+## Modèles Excel
+
+- [Modèle Excel TPS/TVQ gratuit](https://calepin-fiscal.github.io/modele-excel-tps-tvq.html) : un trimestre, sans inscription.
+- [Trousse TPS/TVQ du travailleur autonome québécois](https://calepin-fiscal.github.io/trousse.html) : classeur Excel payant (paiement unique) ; revenus et dépenses, CTI/RTI, taxe nette à remettre pour les 4 trimestres, suivi du seuil de 30 000 $. Compatible Excel, Numbers et Google Sheets, sans macro, remboursable 30 jours.
+
+## Facultatif
+
+- [FAQ et contact](https://calepin-fiscal.github.io/faq.html)
+- [Politique de remboursement](https://calepin-fiscal.github.io/remboursement.html)
