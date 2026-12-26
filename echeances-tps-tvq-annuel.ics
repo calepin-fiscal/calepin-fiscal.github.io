@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calepin Fiscal//Echeances TPS TVQ//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TPS/TVQ - déclarant annuel
+X-PUBLISHED-TTL:P7D
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:20270430-a@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:TPS/TVQ 2026 : dernier jour pour payer (travailleur autonome\, d
+ éclarant annuel)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ 2026 : dernier jour pour payer (travailleur autonome\
+ , déclarant annuel)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ 2026 : dernier jour pour payer (travailleur autonome\
+ , déclarant annuel)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615-a@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:TPS/TVQ 2026 : dernier jour pour la déclaration (travailleur aut
+ onome\, déclarant annuel)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ 2026 : dernier jour pour la déclaration (travailleur
+  autonome\, déclarant annuel)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ 2026 : dernier jour pour la déclaration (travailleur
+  autonome\, déclarant annuel)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280501-a@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:TPS/TVQ 2027 : dernier jour pour payer (travailleur autonome\, d
+ éclarant annuel)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ 2027 : dernier jour pour payer (travailleur autonome\
+ , déclarant annuel)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ 2027 : dernier jour pour payer (travailleur autonome\
+ , déclarant annuel)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
