@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calepin Fiscal//Echeances TPS TVQ//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TPS/TVQ - déclarant trimestriel
+X-PUBLISHED-TTL:P7D
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:20270201-t@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:TPS/TVQ : déclaration et paiement (octobre à décembre 2026)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (octobre à décembre 2026
+ )
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (octobre à décembre 2026
+ )
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-t@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:TPS/TVQ : déclaration et paiement (janvier à mars 2027)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (janvier à mars 2027)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (janvier à mars 2027)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-t@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:TPS/TVQ : déclaration et paiement (avril à juin 2027)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (avril à juin 2027)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (avril à juin 2027)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271101-t@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:TPS/TVQ : déclaration et paiement (juillet à septembre 2027)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (juillet à septembre 2027
+ )
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (juillet à septembre 2027
+ )
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280131-t@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:TPS/TVQ : déclaration et paiement (octobre à décembre 2027)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (octobre à décembre 2027
+ )
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (octobre à décembre 2027
+ )
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280501-t@calepin-fiscal.github.io
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:TPS/TVQ : déclaration et paiement (janvier à mars 2028)
+URL:https://calepin-fiscal.github.io/g-agenda.html
+DESCRIPTION:Outils gratuits pour calculer le montant à remettre : https:
+ //calepin-fiscal.github.io/g-agenda.html\n\nDate tirée des calendriers 
+ publiés par Revenu Québec\, reports compris. Information générale\, 
+ pas un avis fiscal.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (janvier à mars 2028)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TPS/TVQ : déclaration et paiement (janvier à mars 2028)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
